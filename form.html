@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Share your experience with a product you installed.">
+  <title>Product Review Form</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/products.js" defer></script>
+  <script src="js/form.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <h1>Review a product</h1>
+      <p class="intro">Tell us how it went after installation. Fields marked <span class="req">*</span> are required.</p>
+    </header>
+
+    <form action="review.html" method="get">
+
+      <div class="field">
+        <label for="product">Product name <span class="req" aria-hidden="true">*</span></label>
+        <select id="product" name="product" required>
+          <option value="" disabled selected>Select a Product ...</option>
+        </select>
+      </div>
+
+      <fieldset class="field">
+        <legend>Overall rating <span class="req" aria-hidden="true">*</span></legend>
+        <div class="stars">
+          <label for="rating1" class="star"><input type="radio" id="rating1" name="rating" value="1" required><span class="off" aria-hidden="true">&star;</span><span class="on" aria-hidden="true">&starf;</span><span class="sr-only">1 star</span></label>
+          <label for="rating2" class="star"><input type="radio" id="rating2" name="rating" value="2"><span class="off" aria-hidden="true">&star;</span><span class="on" aria-hidden="true">&starf;</span><span class="sr-only">2 stars</span></label>
+          <label for="rating3" class="star"><input type="radio" id="rating3" name="rating" value="3"><span class="off" aria-hidden="true">&star;</span><span class="on" aria-hidden="true">&starf;</span><span class="sr-only">3 stars</span></label>
+          <label for="rating4" class="star"><input type="radio" id="rating4" name="rating" value="4"><span class="off" aria-hidden="true">&star;</span><span class="on" aria-hidden="true">&starf;</span><span class="sr-only">4 stars</span></label>
+          <label for="rating5" class="star"><input type="radio" id="rating5" name="rating" value="5"><span class="off" aria-hidden="true">&star;</span><span class="on" aria-hidden="true">&starf;</span><span class="sr-only">5 stars</span></label>
+        </div>
+      </fieldset>
+
+      <div class="field">
+        <label for="install-date">Date of installation <span class="req" aria-hidden="true">*</span></label>
+        <input type="date" id="install-date" name="install-date" required>
+      </div>
+
+      <fieldset class="field">
+        <legend>Useful features <span class="hint">Select all that apply</span></legend>
+        <div class="checks">
+          <div class="check"><input type="checkbox" id="feat-install" name="features" value="Easy installation"><label for="feat-install">Easy installation</label></div>
+          <div class="check"><input type="checkbox" id="feat-energy" name="features" value="Energy efficiency"><label for="feat-energy">Energy efficiency</label></div>
+          <div class="check"><input type="checkbox" id="feat-quiet" name="features" value="Quiet operation"><label for="feat-quiet">Quiet operation</label></div>
+          <div class="check"><input type="checkbox" id="feat-build" name="features" value="Durable build"><label for="feat-build">Durable build</label></div>
+          <div class="check"><input type="checkbox" id="feat-app" name="features" value="Mobile app control"><label for="feat-app">Mobile app control</label></div>
+        </div>
+      </fieldset>
+
+      <div class="field">
+        <label for="review">Written review <span class="hint">Optional</span></label>
+        <textarea id="review" name="review" rows="5"></textarea>
+      </div>
+
+      <div class="field">
+        <label for="username">Your name <span class="hint">Optional</span></label>
+        <input type="text" id="username" name="username" autocomplete="name">
+      </div>
+
+      <input type="submit" value="Submit review" class="submit">
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Dominic Ogot, Kenya</p>
+  </footer>
+</body>
+</html>
