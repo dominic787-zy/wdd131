@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse vacation rentals in Bamburi with prices and amenities.">
+  <meta name="author" content="Dominic Ogot">
+  <title>Stays | Bamburi Airbnbs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+  <script src="scripts/main.js" defer></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html"><img src="images/logo.svg" alt="Bamburi Airbnbs logo" width="56" height="56"><span>Bamburi Airbnbs</span></a>
+    <nav aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="listings.html">Stays</a></li><li><a href="contact.html">Inquire</a></li></ul></nav>
+  </header>
+  <main>
+    <h1>Our stays</h1>
+    <section class="filters" aria-label="Filter stays">
+      <div><label for="max-price">Max price per night (KES)</label>
+      <select id="max-price" name="max-price"><option value="0">Any price</option><option value="5000">Up to 5,000</option><option value="8000">Up to 8,000</option><option value="12000">Up to 12,000</option></select></div>
+      <div><label for="min-guests">Guests</label>
+      <input type="number" id="min-guests" name="min-guests" min="1" max="12" value="1"></div>
+      <div><label for="favorites-only"><input type="checkbox" id="favorites-only" name="favorites-only"> Show favorites only</label></div>
+    </section>
+    <p id="result-count" aria-live="polite"></p>
+    <div id="listings" class="cards"></div>
+  </main>
+  <footer>
+    <p>&copy; 2026 Dominic Ogot | Bamburi Airbnbs, Mombasa, Kenya</p>
+    <p><a href="references.html">References</a></p>
+  </footer>
+</body>
+</html>
