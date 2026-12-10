@@ -1,10 +1,10 @@
 const properties = [
-  { id: 1, name: "Palm Breeze Studio", area: "Bamburi", price: 4500, guests: 2, amenities: ["Wi-Fi", "Air conditioning", "Beach 3 minutes away"], image: "images/stay-1.svg", alt: "Illustration of a blue studio house beside the sea" },
-  { id: 2, name: "Coral Sunset Apartment", area: "Bamburi", price: 6500, guests: 4, amenities: ["Wi-Fi", "Pool access", "Fully equipped kitchen"], image: "images/stay-2.svg", alt: "Illustration of a red-roofed apartment at sunset" },
-  { id: 3, name: "Mangrove Family Home", area: "Shanzu", price: 9500, guests: 6, amenities: ["Garden", "Parking", "Air conditioning", "Backup generator"], image: "images/stay-3.svg", alt: "Illustration of a green family home with a garden" },
-  { id: 4, name: "Nyali Skyline Suite", area: "Nyali", price: 8000, guests: 3, amenities: ["Sea view", "Wi-Fi", "Gym access"], image: "images/stay-4.svg", alt: "Illustration of a modern suite under a bright sun" },
-  { id: 5, name: "Swahili Courtyard Villa", area: "Bamburi", price: 14000, guests: 8, amenities: ["Private pool", "Chef on request", "Parking", "Wi-Fi"], image: "images/stay-5.svg", alt: "Illustration of a coastal villa with a courtyard" },
-  { id: 6, name: "Dolphin Cove Cottage", area: "Mtwapa", price: 5500, guests: 2, amenities: ["Quiet location", "Wi-Fi", "Breakfast included"], image: "images/stay-6.svg", alt: "Illustration of a small cottage near a cove" }
+  { id: 1, name: "Palm Breeze Studio", area: "Bamburi", price: 4500, guests: 2, amenities: ["Wi-Fi", "Air conditioning", "Beach 3 minutes away"], image: "images/bnb-1.png", alt: "Sitting room of the Palm Breeze Studio" },
+  { id: 2, name: "Coral Sunset Apartment", area: "Bamburi", price: 6500, guests: 4, amenities: ["Wi-Fi", "Pool access", "Fully equipped kitchen"], image: "images/bnb-2.png", alt: "Sitting room of the Coral Sunset Apartment" },
+  { id: 3, name: "Mangrove Family Home", area: "Shanzu", price: 9500, guests: 6, amenities: ["Garden", "Parking", "Air conditioning", "Backup generator"], image: "images/bnb-3.png", alt: "Sitting room of the Mangrove Family Home" },
+  { id: 4, name: "Nyali Skyline Suite", area: "Nyali", price: 8000, guests: 3, amenities: ["Sea view", "Wi-Fi", "Gym access"], image: "images/bnb-4.jpeg", alt: "Sitting room of the Nyali Skyline Suite" },
+  { id: 5, name: "Swahili Courtyard Villa", area: "Bamburi", price: 14000, guests: 8, amenities: ["Private pool", "Chef on request", "Parking", "Wi-Fi"], image: "images/bnb-5.jpeg", alt: "Sitting room of the Swahili Courtyard Villa" },
+  { id: 6, name: "Dolphin Cove Cottage", area: "Mtwapa", price: 5500, guests: 2, amenities: ["Quiet location", "Wi-Fi", "Breakfast included"], image: "images/bnb-6.jpeg", alt: "Sitting room of the Dolphin Cove Cottage" }
 ];
 
 const FAVORITES_KEY = "bamburiFavorites";
